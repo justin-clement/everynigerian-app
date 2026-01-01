@@ -1,0 +1,15 @@
+.searchBar {
+    display: flex;
+    justify-content: space-around;
+}
+
+.textArea {
+    padding: 5px;
+    border: none;
+    outline: 1px solid gray;
+    border-radius: 6px;
+}
+
+.searchButton {
+    padding: 5px;
+}
